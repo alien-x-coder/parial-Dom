@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+
+    <button> Touch Me Not!</button>
+    
+
+    <script>
+
+        let btn = document.querySelector("button")
+
+        // innerText
+        // btn.innerText="Ramesh"
+
+        // addEventListener()
+        btn.addEventListener("click", ()=>{
+            setInterval(hello, 100)
+        })
+
+
+        let arr = ["red", "green", "blue", "yellow", "purple","tomato"]
+
+        function hello(){
+            // console.log("I am clicked")
+            // alert("I am clicked")
+            // document.body.style.backgroundColor = "red"
+
+            // let random = parseInt(Math.random()*arr.length) 
+            // console.log(random)
+
+            let c1 = parseInt(Math.random()*256)
+            let c2 = parseInt(Math.random()*256)
+            let c3 = parseInt(Math.random()*256)
+
+            // rgb(c1,c2,c3)
+            document.body.style.backgroundColor = `rgb(${c1},${c2},${c3})`
+            
+        }
+
+
+        
+
+    </script>
+</body>
+</html>

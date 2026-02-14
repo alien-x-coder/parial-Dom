@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span>Person:</span> <span class="score"> 0 </span>
+    <br>
+    <span>Computer:</span> <span class="score"> 0 </span>
+    <br/>
+    <button> Head</button>
+    <button> Tail</button>
+
+    <script>
+
+         let btns = document.querySelectorAll("button")
+         let score_span = document.querySelectorAll(".score")
+
+        //  btns[0].addEventListener("click", heelo1)
+        //  btns[1].addEventListener("click", heelo1)
+
+        for(let t of btns){
+            // console.log(t.innerText)
+            t.addEventListener("click", (eventObj)=>{toss(eventObj, t.innerText)})
+           
+        }
+
+        function addEventListener(event, fun){
+          
+        // fun = (eventObj)=>toss(t.innerText)
+
+        // function fun(eventObj){
+        //     toss(t.innerText)
+        // }
+
+        
+
+            fun(eventObj)
+
+        }
+
+        function toss(eventObj,str){
+             
+            console.log(str)
+            
+
+        }
+
+
+
+    </script>
+    
+</body>
+</html>

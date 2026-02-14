@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .ramesh{
+         background-color: red;
+         color: white
+        }
+        .sohan{
+         background-color: tomato;
+          color: wheat
+        }
+    </style>
+</head>
+<body>
+    <h1 class="ramesh" id="pankaj"> Hello </h1>
+    <button> Change Me</button>
+
+    <script>
+        let heading = document.querySelector("h1")
+        let btn = document.querySelector("button")
+
+        btn.addEventListener("click", ()=>{
+            // heading.className = "sohan"
+            // heading.style.color = "wheat"
+            // heading.style.backgroundColor = "tomato"
+            // heading.style.textAlign = "center"
+            heading.style.cssText = `
+              color: wheat;
+              background-color: tomato;
+              text-align: center     
+            `
+        })
+
+        
+    </script>
+</body>
+</html>

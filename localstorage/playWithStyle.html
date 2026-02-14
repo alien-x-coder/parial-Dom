@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Playwrite+CU+Guides&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <!-- <style>
+        h1{
+            /* font-family: "Playwrite CU Guides", fantasy ; */
+            font-family: "Bitcount Grid Double";
+        }
+    </style> -->
+</head>
+<body>
+    <h1> Welcome to the Page </h1>
+    <input type="color" id="text-color">
+    <select id="align-dropdown">
+         <option value="left">Left</option>
+         <option value="right">Right</option>
+         <option value="center">Center</option>
+    </select>
+
+    <select id="fonts-dropdown">
+         <option value="default">Select any One</option>
+        <option value="cursive">Cursive</option>
+        <option value="bitcount">Bitcount</option>
+         <option value="playwrite">Playwrite</option>
+    </select>
+
+
+    <script>
+        let h1 = document.querySelector("h1")
+        let input = document.querySelector("#text-color")
+        let align_dropdown = document.querySelector("#align-dropdown")
+        let fonts_dropdown = document.querySelector("#fonts-dropdown")
+
+
+
+
+        let styleObj = {}
+
+
+        let styleObj_json = localStorage.getItem("style")
+        if(styleObj_json){
+            styleObj = JSON.parse(styleObj_json)
+        }
+
+        // for(let t in styleObj){
+        //     h1.style[t] = styleObj[t]
+        // }
+
+        Object.assign(h1.style, styleObj)
+
+
+        input.addEventListener("input", ()=>{
+            let value = input.value
+            styleObj["color"] = value
+             h1.style.color = value
+             ls()
+        })
+
+        align_dropdown.addEventListener("change", ()=>{
+            let value = align_dropdown.value 
+              styleObj["textAlign"] = value
+             h1.style.textAlign = value
+             ls()
+
+        })
+
+        fonts_dropdown.addEventListener("change", ()=>{
+            let value = fonts_dropdown.value 
+
+            let obj = {
+                "cursive" : "cursive",
+                "playwrite": "Playwrite CU Guides",
+                "bitcount":"Bitcount Grid Double"
+            }
+             h1.style.fontFamily = obj[value]
+
+                styleObj["fontFamily"] = obj[value]
+
+                ls()
+
+        })
+
+
+        function ls(){
+             localStorage.setItem("style", JSON.stringify(styleObj))
+        }
+    </script>
+
+</body>
+</html>

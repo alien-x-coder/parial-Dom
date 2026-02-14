@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <span>Person:</span> <span class="score"> 0 </span>
+    <br>
+    <span>Computer:</span> <span class="score"> 0 </span>
+    <br/>
+    <button> Head</button>
+    <button> Tail</button>
+
+    <script>
+
+         let btns = document.querySelectorAll("button")
+         let score_span = document.querySelectorAll(".score")
+
+        //  btns[0].addEventListener("click", heelo1)
+        //  btns[1].addEventListener("click", heelo1)
+
+        for(let t of btns){
+            // console.log(t.innerText)
+            // t.addEventListener("click", ()=>toss(t.innerText))
+            t.addEventListener("click", toss)
+        }
+
+        function toss(eventObj){
+            let selectedElement = eventObj.target // <button> Head </button>
+            let selectedValue = selectedElement.innerText 
+            // console.log("Hello")
+
+            let arr = ["head", "tail"]
+            let randomIndex = parseInt(Math.random()*arr.length)
+            let tossValue = arr[randomIndex]
+
+            console.log("user Selection", selectedValue)
+            console.log("toss value", tossValue)
+
+            if(selectedValue.toLowerCase() == tossValue.toLowerCase()){
+                score_span[0].innerText = +score_span[0].innerText + 1
+            }
+            else{
+                 score_span[1].innerText = +score_span[1].innerText + 1
+            }
+            
+
+        }
+
+
+
+    </script>
+    
+</body>
+</html>

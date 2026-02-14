@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="headings">
+
+    </div>
+
+    <button> Add Heading</button>
+
+    <script>
+      let btn = document.querySelector("button")
+      let divSection = document.querySelector(".headings")
+      btn.addEventListener("click", adding)
+      
+      let c = 0
+      function adding(){
+          let h =  document.createElement("h1") // <h1> </h1>
+          h.innerText = "Ramesh"+ ++c // <h1> Ramesh </h1>
+          let para = document.createElement("p")
+          para.innerText = "Ramesh"
+          divSection.append(h,para)
+        // divSection.prepend(h)
+        // divSection.appendChild(h)
+        //  divSection.appendChild(p)
+
+      }
+    </script>
+</body>
+</html>

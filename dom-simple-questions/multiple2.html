@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="a">Btn1</button>
+    <button id="b">Btn2</button>
+    <button id="c">Btn3</button>
+    <button id="d">Btn4</button>
+    <button id="e">Btn5</button>
+    <button id="f">Btn6</button>
+    
+    <p>0</p>
+
+    <script>
+
+     let btns = document.querySelectorAll("button")
+     let para = document.querySelector("p")
+
+     let arr = new Array(btns.length) // [ , , , , , ]
+    // let arr = []
+    arr.fill(false) // [f,f,T,f,f,f]
+
+     for(let i = 0 ;i<=btns.length-1; i++){
+        // btns[i].addEventListener("click", (e)=>update(e,i))
+          btns[i].addEventListener("click", (e)=>{
+              
+          })
+     }
+     
+    //  function update(e,index){
+        
+    //     if(arr[index] == true){ // 2
+    //         return
+    //     }
+
+    //     arr[index] = true
+         
+        
+    //     para.innerText = +para.innerText + 1
+    //  }
+
+
+
+
+    </script>
+</body>
+</html>
+
+

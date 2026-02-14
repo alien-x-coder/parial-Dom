@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <p>Hello, I am dancing</p>
+     <h2> Ramesh</h2>
+
+
+     <!-- <script src="app.js"></script> -->
+      <script>
+          // localStorage
+
+          let para = document.querySelector("p")
+          let heading = document.querySelector("h2")
+          let value1 = para.innerText
+          let value2 = heading.innerText
+
+          let obj = {
+            v1: value1,
+            v2: value2
+          }
+
+          let jsonData = JSON.stringify(obj)
+
+          localStorage.setItem("data", jsonData)
+
+        //   localStorage.setItem("key1", JSON.stringify(value1))
+        //   localStorage.setItem("key2", JSON.stringify(value2))
+
+
+      </script>
+</body>
+</html>

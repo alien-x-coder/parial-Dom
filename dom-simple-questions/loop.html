@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="a">Btn1</button>
+    <button id="b">Btn2</button>
+    <button id="c">Btn3</button>
+    <button id="d">Btn4</button>
+    <button id="e">Btn5</button>
+    <button id="f">Btn6</button>
+    
+    <p>0</p>
+
+    <script>
+
+     let btns = document.querySelectorAll("button")
+     let para = document.querySelector("p")
+
+    
+
+     for(let i = 0 ;i<=5; i++){
+        //  const a = "hello"
+          btns[i].addEventListener("click", (e)=>{
+            console.log(i)
+                btns[i].style.backgroundColor = "green"
+          })
+
+          console.log("loop complete")
+     }
+
+
+    //  {
+    //      i = 0
+    //      btn[0].addEventListener()
+    //  }
+
+    //  {
+    //      i = 1
+    //      btn[1].addEventListener()
+    //  }
+
+    //  {
+    //    i = 2 
+    //     btn[2].addEventListener()
+    //  }
+
+
+
+
+
+
+
+
+
+
+
+    //  console.log("outside",i)// var => 6, let => error
+     
+  
+
+
+
+    </script>
+</body>
+</html>
+
+
